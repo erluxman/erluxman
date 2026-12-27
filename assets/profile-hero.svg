@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Laxman Bhattarai — Senior Mobile and AI Systems Engineer">
+  <defs>
+    <linearGradient id="psky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#1E2D4D"/>
+      <stop offset="55%" stop-color="#3C5075"/>
+      <stop offset="100%" stop-color="#171E2E"/>
+    </linearGradient>
+    <radialGradient id="psun" cx="80%" cy="42%" r="34%">
+      <stop offset="0%" stop-color="#F5E6C8" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#FF7E57" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF7E57" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="250" rx="22" fill="#0F0F12" stroke="#2A2A30" stroke-width="1.5"/>
+  <clipPath id="pc"><rect x="1" y="1" width="958" height="248" rx="21"/></clipPath>
+  <g clip-path="url(#pc)">
+    <rect width="960" height="190" fill="url(#psky)"/>
+    <rect width="960" height="190" fill="url(#psun)"/>
+    <path d="M0 140 L145 114 L295 130 L460 98 L615 122 L775 94 L960 116 L960 196 L0 196 Z" fill="#2A3956" opacity="0.7"/>
+    <path d="M0 166 L175 148 L355 162 L545 140 L740 156 L960 142 L960 196 L0 196 Z" fill="#141926"/>
+    <rect y="182" width="960" height="68" fill="#0F0F12"/>
+  </g>
+  <text x="38" y="38" fill="#DCE2F2" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700" letter-spacing="1.6" opacity="0.9">LAXMAN BHATTARAI (ERLUXMAN) · WORLDWIDE REMOTE (GMT+5:45)</text>
+  <text x="922" y="38" text-anchor="end" fill="#DCE2F2" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" opacity="0.75">erluxman.dev</text>
+  <text x="38" y="78" fill="#F7F5EF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6">Senior Mobile &amp; AI Systems Engineer.</text>
+  <text x="38" y="106" fill="#E3E7F2" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" opacity="0.9">8+ yrs Flutter &amp; Kotlin (1M+ installs) · Upwork Top Rated Plus (100% JSS, 5k+ hrs) · 2.9k★ OSS</text>
+  <rect x="36" y="152" width="888" height="72" rx="18" fill="#EFE6D2"/>
+  <text x="58" y="177" fill="#5D5549" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">MOBILE-FIRST · LOCAL-FIRST AI · RUST CORES &amp; GPU APPS · CLOUDFLARE EDGE</text>
+  <text x="58" y="203" fill="#0F0F12" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15.2" font-weight="800">Flutter · Kotlin/Compose · Rust (FFI / wgpu / SQLCipher) · Electron / MCP · Cloudflare</text>
+  <rect x="720" y="170" width="184" height="36" rx="18" fill="#0F0F12"/>
+  <text x="812" y="193" text-anchor="middle" fill="#F3F1EC" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="700">Hire · Try Products ↗</text>
+</svg>

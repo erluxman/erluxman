@@ -1,47 +1,69 @@
-# Hi, I'm Laxman Bhattarai (`erluxman`)
+<a href="https://erluxman.dev"><img src="img/header.webp" width="100%" alt="Mobile apps, built or rescued, start to finish. Laxman Bhattarai, a mobile engineer in Kathmandu with eight years of Flutter and native Android."></a>
 
-**Senior Mobile & AI Systems Engineer** — I build production **Flutter & Native Android (Kotlin/Jetpack Compose)** apps, **local-first Rust & Electron tools**, **MCP/AI agent workflows**, and **Cloudflare edge backends**.
+<p align="center">
+<a href="https://erluxman.dev"><img src="img/button-site.webp" height="58" alt="My site"></a>
+<a href="https://www.upwork.com/freelancers/erluxman"><img src="img/button-upwork.webp" height="58" alt="Hire on Upwork"></a>
+<a href="https://blog.erluxman.dev"><img src="img/button-posts.webp" height="58" alt="Blog"></a>
+<a href="https://x.com/erluxman"><img src="img/button-x.webp" height="58" alt="X"></a>
+</p>
 
-- **8+ years shipping mobile products** — 1M+ combined installs across FinTech, EdTech, HealthTech, and productivity
-- **Upwork Top Rated Plus** — 100% Job Success Score · 5,000+ billed hours consulting for US & EU product teams
-- **Open-source creator** — [awesomefluttertips](https://github.com/erluxman/awesomefluttertips) (2,900+ ★)
+<img src="img/numbers.webp" width="100%" alt="8+ years building mobile apps, 11,600+ hours worked on Upwork, 100% job success on Upwork, 2,900+ stars for my Flutter tips.">
 
----
+## Client apps
 
-### Public Builds
+<p align="center">
+<a href="https://play.google.com/store/apps/details?id=com.toyanathpatro.gurkha"><img src="img/toyanath-patro.webp" width="49%" alt="Toyanath Patro: A Nepali calendar with 127 years in print behind it. 100,000+ downloads."></a>
+<a href="https://play.google.com/store/apps/details?id=nl.yellowq"><img src="img/yellowq.webp" width="49%" alt="yellowQ: Field crews get work orders, photos and signatures done, even offline."></a>
+</p>
 
-| Project | Stack | What it does |
-| :--- | :--- | :--- |
-| **[Aira (`bridza`)](https://github.com/erluxman/bridza)** | `Electron 33` · `React 19` · `Git` | Local-first AI workflow orchestrator (*"Jira for the AI era"*) where agent stages run as pure functions over git diffs. |
-| **[Learn](https://github.com/erluxman/learn)** | `Swift` · `SwiftUI` · `Accessibility` | Overpowered macOS Spotlight: searches every app's menu shortcuts, on-screen UI elements, and terminal grids — type what you see and it clicks it. |
-| **[System Visualizer](https://github.com/erluxman/luxstore)** | `Rust` · `Electron` · `CLI` | Local-only static code analyzer mapping every screen, action, and data path across Flutter, React/Next.js, Cloudflare Workers, Android/iOS, and Python *(macOS & Arch Linux binaries)*. |
-| **[gitGraph](https://github.com/erluxman/gitgraph)** | `TypeScript` · `Chrome` · `VS Code` | Visual PR blast-radius analyzer using PageRank + in-degree dependency scoring across Chrome & VS Code extensions. |
-| **[Skills Router](https://github.com/erluxman/skills_router)** | `Node.js` · `Claude Code Hooks` | Deterministic 23-intent skill router, lazy skill loader, and context-window governor for AI coding agents. |
-| **[DumbLauncher](https://github.com/erluxman/dumblauncher)** | `Kotlin` · `Jetpack Compose` · `KSP` | Minimalist native Android focus launcher built with modern Compose architecture. |
-| **[evo-4-omarchy](https://github.com/erluxman/evo-4-omarchy)** | `Python` · `QML` · `C (kmod)` | Plug-and-play Audient EVO 4 audio control & zero-dropout Linux kernel module for Arch/Hyprland. |
-| **[Awesome Flutter Tips](https://github.com/erluxman/awesomefluttertips)** | `Dart` · `Flutter` | 2,900+ ★ curated community reference for Flutter/Dart patterns and UI craft. |
+<p align="center">
+<a href="https://goalnepal.com/"><img src="img/goalnepal.webp" width="49%" alt="GoalNepal: The app of Nepal’s football site: news, matches and expert views."></a>
+<a href="https://app.kazeel.com/a/"><img src="img/kazeel.webp" width="49%" alt="Kazeel: People finish small tasks and earn rewards they can turn into cash."></a>
+</p>
 
----
+<a href="https://www.upwork.com/freelancers/erluxman"><img src="img/review.webp" width="100%" alt="A client on Upwork, 5.0 stars: jokes don’t make code, luckily his code ain’t a joke. He is a great freelancer to work with, his Flutter skills are amazing. […] You can trust this guy with your project."></a>
 
-### Selected Private Systems *(demos & walkthroughs available on request)*
+## Apps of my own
 
-- **Career Growth** — Local-first **Flutter** app over a threaded **Rust core engine** (`flutter_rust_bridge`, `#![forbid(unsafe_code)]`, `rusqlite`, permissioned `AgentDoor` consent/budget guardrails) backed by a **Rust-compiled Cloudflare Worker** (`worker-build`, D1, R2, WorkOS).
-- **Skill Router Desktop** — **100% pure Rust GPU-rendered desktop app** (`egui`, `wgpu`, WGSL 3D shaders — zero browser/JS) analyzing and replaying AI coding sessions across 10 agent tools.
-- **PowerDeck** — Local-first presentation & video editor (**Electron**, **React**, **Swift 6 / Metal**, `ffmpeg`) with a **built-in MCP server** for live human + AI agent co-editing, plus an Android **CameraX + MediaPipe / TFLite** companion app.
-- **Life OS & Focus Pilot** — **Flutter** apps backed by a **SQLCipher-encrypted Rust core** (`lifeos_native`), **Cloudflare Workers + Durable Objects** (`UserVault`, `RealtimeDocHub`, D1), and native Kotlin Compose widgets.
+<p align="center">
+<a href="https://github.com/erluxman/luxstore/tree/main/products/focus-pilot"><img src="img/focus-pilot.webp" width="49%" alt="Focus Pilot: Put the phone face down and your focus time flies a real route."></a>
+<a href="https://github.com/erluxman/luxstore/tree/main/products/productive"><img src="img/life-os.webp" width="49%" alt="Life OS: Habits, focus, calendar and a journal, encrypted on the phone."></a>
+</p>
 
----
+<p align="center">
+<a href="https://github.com/erluxman/dumblauncher"><img src="img/dumblauncher.webp" width="49%" alt="DumbLauncher: A plain home screen that asks you to breathe before you open an app."></a>
+<a href="https://github.com/erluxman/luxstore/tree/main/products/career-growth"><img src="img/career-growth.webp" width="49%" alt="Career Growth: How far you are from the role you want, and what to do today."></a>
+</p>
 
-### Core Stack
+## AI that people stay in charge of
 
-- **Mobile:** Flutter / Dart (`Riverpod`, `go_router`, `flutter_rust_bridge`) · Native Android (`Kotlin`, `Jetpack Compose`, `Coroutines/Flow`, `CameraX`)
-- **Systems & Desktop:** Rust (`wgpu`, `egui`, `rusqlite`, `SQLCipher`, FFI) · Electron · TypeScript / React 19 · Swift / SwiftUI / Metal
-- **AI & Edge:** AI Agents & MCP Servers · On-Device ML (`TFLite`, `MediaPipe`, `ONNX Runtime`, `Ollama`) · Cloudflare (`Workers`, `Durable Objects`, `D1`, `R2`, `Pages`)
+<p align="center">
+<a href="https://github.com/erluxman/bridza"><img src="img/aira.webp" width="49%" alt="Aira: An AI tool does each small stage, and you check it before the next."></a>
+<a href="https://github.com/erluxman/luxstore/tree/main/products/skill-router"><img src="img/skill-router.webp" width="49%" alt="Skill Router Desktop: Replays what an AI coding agent did, like a film."></a>
+</p>
 
----
+## And whatever else needed building
 
-### Work With Me
+<p align="center">
+<a href="https://github.com/erluxman/learn"><img src="img/learn.webp" width="49%" alt="Learn for macOS: Type what you see on the screen, and it gets clicked."></a>
+<a href="https://github.com/erluxman/luxstore/tree/main/products/system-visualizer"><img src="img/system-visualizer.webp" width="49%" alt="System Visualizer: A map of every screen and action in an app’s code."></a>
+</p>
 
-Open to **Senior / Staff Worldwide-Remote Mobile & AI Systems roles** and select **architecture / build sprints** (GMT+5:45 — strong EU & APAC overlap, async-friendly for US teams).
+<p align="center">
+<a href="https://github.com/erluxman/gitgraph"><img src="img/gitgraph.webp" width="49%" alt="gitGraph: Shows what else a code change could break."></a>
+<a href="https://github.com/erluxman/evo-4-omarchy"><img src="img/evo-4.webp" width="49%" alt="evo-4-omarchy: Makes one sound card work properly on Linux."></a>
+</p>
 
-[**erluxman.dev**](https://erluxman.dev) · [**Blog**](https://blog.erluxman.dev) · [**Hire on Upwork (Top Rated Plus)**](https://www.upwork.com/freelancers/erluxman) · [**X (@erluxman)**](https://x.com/erluxman)
+## From the blog
+
+<a href="https://blog.erluxman.dev/ai-tools-dopamine-machine-for-engineers"><img src="img/blog.webp" width="100%" alt="AI Tools Are a Dopamine Machine for Software Engineers. The same loop that keeps you scrolling now keeps you coding."></a>
+
+I also wrote [100 Flutter tips in 100 days](https://github.com/erluxman/awesomefluttertips).
+
+## What I work with
+
+- **Mobile:** Flutter and Dart, native Android with Kotlin and Jetpack Compose
+- **Systems and desktop:** Rust, Electron, TypeScript and React, Swift and SwiftUI
+- **AI and edge:** AI agents and MCP servers, on-device models, Cloudflare Workers and Durable Objects
+
+Open to senior and lead remote roles or short sprints. I’m at GMT+5:45, which overlaps well with Europe and Asia.
